@@ -1,3 +1,4 @@
+- make sure the branch is **master**
 - update revela versions in Cargo.lock and third_party/move/tools/revela/Cargo.toml
 ```
 diff --git a/Cargo.lock b/Cargo.lock
